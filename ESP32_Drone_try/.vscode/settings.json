@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "altitudecontroller.h": "c",
+        "crsfparser.h": "c",
+        "sensorreader.h": "c",
+        "pidcontroller.h": "c",
+        "cstdint": "c"
+    }
+}
